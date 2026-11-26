@@ -1,0 +1,8 @@
+{
+  "best_f1_threshold": 0.65,
+  "best_f1_score": 0.36265060240963853,
+  "best_cost_threshold": 0.65,
+  "min_total_cost": 2258.0,
+  "fn_cost_weight": 5.0,
+  "fp_cost_weight": 1.0
+}
